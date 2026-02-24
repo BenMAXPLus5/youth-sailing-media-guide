@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently \"vite\" \"npm run dev:server\"",
-    "dev:server": "cd server && npx tsx watch src/index.ts",
+    "dev:server": "cd server && PORT=3000 npx tsx watch src/index.ts",
     "build": "npm run build:client && npm run build:server",
     "build:client": "vite build",
     "build:server": "cd server && npx tsc",
