@@ -1,0 +1,45 @@
+:root {
+  /* Ocean/island theme tokens */
+  --color-sea-primary: #1459e1;
+  --color-sea-dark: #142857;
+  --color-sea-light: #eef7ff;
+  --color-sand: #f4daaa;
+  --color-sand-dark: #ab501a;
+  --color-coral: #f83b3b;
+  --color-coral-light: #ffa0a0;
+
+  /* Text sizing (adjustable via TextSizeControls) */
+  --text-scale: 1;
+  --text-base: calc(1rem * var(--text-scale));
+  --text-lg: calc(1.125rem * var(--text-scale));
+  --text-xl: calc(1.25rem * var(--text-scale));
+  --text-2xl: calc(1.5rem * var(--text-scale));
+  --text-3xl: calc(1.875rem * var(--text-scale));
+
+  /* Layout */
+  --nav-height: 4rem;
+  --bottom-nav-height: 4rem;
+  --content-max-width: 48rem;
+}
+
+/* Reduce animations when user prefers */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Also respect our custom toggle */
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

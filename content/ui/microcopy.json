@@ -1,0 +1,66 @@
+{
+  "buttons": {
+    "startRecording": {
+      "short": "Record",
+      "medium": "Start recording",
+      "long": "Start practice recording (camera + mic)"
+    },
+    "stopRecording": {
+      "short": "Stop",
+      "medium": "Stop recording",
+      "long": "Stop and save my practice clip"
+    },
+    "saveLocal": {
+      "short": "Save",
+      "medium": "Save on this device",
+      "long": "Save this clip on this device (no upload)"
+    },
+    "upload": {
+      "short": "Upload",
+      "medium": "Upload clip",
+      "long": "Upload my clip (only with permission)"
+    },
+    "copyScript": {
+      "short": "Copy",
+      "medium": "Copy script",
+      "long": "Copy this script to paste anywhere"
+    },
+    "reportMock": {
+      "short": "Report",
+      "medium": "Report (practice)",
+      "long": "Practice reporting this comment (mock)"
+    },
+    "exportCsv": {
+      "short": "Export",
+      "medium": "Export CSV",
+      "long": "Export assessments as a CSV file"
+    },
+    "importCsv": {
+      "short": "Import",
+      "medium": "Import CSV",
+      "long": "Import assessments from a CSV file"
+    },
+    "readAloud": {
+      "short": "Read",
+      "medium": "Read aloud",
+      "long": "Read this section out loud"
+    }
+  },
+  "modals": {
+    "consentTitle": {
+      "short": "Quick Safety Check",
+      "medium": "Before we record or upload",
+      "long": "Quick safety check before recording or uploading"
+    },
+    "consentBodyYouth": {
+      "short": "Recording is optional. Don't share private info.",
+      "medium": "Recording is optional. Use a nickname only. Don't share private info or locations.",
+      "long": "Recording is optional. Use a nickname only. Don't share private info (full name, exact location, hotel, injuries). If you're under 13, ask a parent/guardian to confirm before recording or uploading."
+    },
+    "consentBodyCoach": {
+      "short": "Keep it safe and respectful.",
+      "medium": "Use this tool for skill practice. Avoid collecting personal info.",
+      "long": "Use this tool for communication skill practice. Avoid collecting personal info. Confirm guardian permission before recording/uploading youth media. Store data only as long as needed."
+    }
+  }
+}

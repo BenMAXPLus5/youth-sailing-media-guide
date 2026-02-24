@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './tokens.css';
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-size: var(--text-base);
+  }
+
+  body {
+    @apply min-h-screen;
+  }
+
+  /* Focus visible styling for keyboard navigation */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-sea-600;
+  }
+
+  /* Skip to content link */
+  .skip-link {
+    @apply absolute -top-10 left-4 z-50 bg-sea-700 text-white px-4 py-2 rounded-b-lg transition-all;
+  }
+  .skip-link:focus {
+    @apply top-0;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 rounded-xl
+           bg-sea-600 text-white font-medium
+           hover:bg-sea-700 active:bg-sea-800
+           focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sea-600
+           transition-colors;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 rounded-xl
+           bg-sand-100 text-sea-900 font-medium
+           border border-sand-300
+           hover:bg-sand-200 active:bg-sand-300
+           dark:bg-sea-900 dark:text-sea-100 dark:border-sea-700
+           dark:hover:bg-sea-800
+           focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sea-600
+           transition-colors;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 rounded-xl
+           bg-coral-600 text-white font-medium
+           hover:bg-coral-700 active:bg-coral-800
+           focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral-600
+           transition-colors;
+  }
+
+  .card {
+    @apply bg-white dark:bg-sea-900 rounded-2xl border border-gray-200 dark:border-sea-800
+           p-4 sm:p-6 shadow-sm;
+  }
+
+  .section-heading {
+    @apply text-xl sm:text-2xl font-display font-bold text-sea-900 dark:text-sea-100;
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    font-size: 12pt;
+    color: #000;
+    background: #fff;
+  }
+}

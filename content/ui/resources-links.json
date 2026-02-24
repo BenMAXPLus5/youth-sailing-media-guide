@@ -1,0 +1,82 @@
+[
+  {
+    "label": "US Sailing Athlete Safety Handbook (2025 PDF)",
+    "url": "https://www.ussailing.org/wp-content/uploads/2025/01/2025-Athlete-Safety-Handbook.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "US Sailing SafeSport Policy Handbook (PDF)",
+    "url": "https://www.ussailing.org/wp-content/uploads/2018/12/SafeSportHandbook.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "US Sailing Athlete Safety landing page",
+    "url": "https://www.ussailing.org/athlete-safety/",
+    "type": "primary"
+  },
+  {
+    "label": "World Sailing Safeguarding Policy and Procedures (May 2024 PDF)",
+    "url": "https://d7qh6ksdplczd.cloudfront.net/sailing/wp-content/uploads/2024/05/23014855/Safeguarding-Policy-and-Procedures-May-2024-1.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "World Sailing Regulations (2025 PDF – Media Rights section included)",
+    "url": "https://d7qh6ksdplczd.cloudfront.net/sailing/wp-content/uploads/2022/10/07102946/2025-Regulations.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "World Sailing Athlete Media Requirements (Youth Worlds 2018 PDF)",
+    "url": "https://www.sailing.org/tools/documents/2018YouthWorldsAthleteMediaRequirements-%5B24150%5D.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "World Sailing Athlete Media Guide (Sailing World Cup Final 2014 PDF)",
+    "url": "https://www.sailing.org/tools/documents/2014SWCFinalAthleteMediaGuide-%5B18023%5D.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "U.S. Center for SafeSport – Minor Athlete General Consent Form (PDF)",
+    "url": "https://uscenterforsafesport.org/wp-content/uploads/2020/09/General_Consent_Form_Finalv2.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "SafeSport MAAPP – 2025 General Consent Form (PDF)",
+    "url": "https://maapp.uscenterforsafesport.org/wp-content/uploads/2024/07/2025-General-Consent-Form.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "SafeSport MAAPP – Electronic Communications One-Pager (PDF)",
+    "url": "https://uscenterforsafesport.org/wp-content/uploads/2021/03/MAAPP_OnePagers_Communication.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "FTC – COPPA Rule (official)",
+    "url": "https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa",
+    "type": "primary"
+  },
+  {
+    "label": "CDC – Plain Language resources",
+    "url": "https://www.cdc.gov/health-literacy/php/develop-materials/plain-language.html",
+    "type": "primary"
+  },
+  {
+    "label": "CDC – CERC: Introduction (PDF)",
+    "url": "https://www.cdc.gov/cerc/media/pdfs/CERC_Introduction.pdf",
+    "type": "primary"
+  },
+  {
+    "label": "Olympic.ca – Media Training Tips (PDF)",
+    "url": "https://sport.olympic.ca/oly/wp-content/uploads/2021/06/Media-Training-Tips.pdf",
+    "type": "secondary"
+  },
+  {
+    "label": "UBC – Media Training Takeaways (PDF)",
+    "url": "https://news.ubc.ca/wp-content/uploads/2021/02/Media-Training-Takeaways_FINAL.pdf",
+    "type": "secondary"
+  },
+  {
+    "label": "WCAG 2.2 (W3C)",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "type": "secondary"
+  }
+]

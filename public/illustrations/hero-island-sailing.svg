@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Sky -->
+  <rect width="400" height="300" fill="#eef7ff"/>
+  <!-- Water -->
+  <path d="M0 180 Q100 170 200 180 Q300 190 400 175 L400 300 L0 300Z" fill="#59b3ff" opacity="0.3"/>
+  <path d="M0 200 Q80 190 160 200 Q240 210 320 195 Q360 190 400 195 L400 300 L0 300Z" fill="#3391ff" opacity="0.4"/>
+  <!-- Island -->
+  <ellipse cx="320" cy="210" rx="60" ry="15" fill="#f4daaa"/>
+  <path d="M310 210 Q320 170 330 210" fill="#4ade80" opacity="0.7"/>
+  <path d="M300 210 Q315 165 325 210" fill="#22c55e" opacity="0.6"/>
+  <!-- Sailboat -->
+  <g transform="translate(150,120)">
+    <!-- Hull -->
+    <path d="M-30 40 L-20 55 L40 55 L50 40Z" fill="#1459e1" opacity="0.8"/>
+    <!-- Mast -->
+    <line x1="10" y1="-40" x2="10" y2="45" stroke="#374151" stroke-width="2"/>
+    <!-- Main sail -->
+    <path d="M10 -35 L10 35 L45 35Z" fill="white" stroke="#d1d5db" stroke-width="0.5"/>
+    <!-- Jib -->
+    <path d="M10 -30 L10 25 L-20 25Z" fill="#eef7ff" stroke="#d1d5db" stroke-width="0.5"/>
+  </g>
+  <!-- Sun -->
+  <circle cx="60" cy="50" r="25" fill="#fbbf24" opacity="0.8"/>
+  <!-- Clouds -->
+  <g opacity="0.5">
+    <ellipse cx="280" cy="50" rx="35" ry="12" fill="white"/>
+    <ellipse cx="300" cy="45" rx="25" ry="10" fill="white"/>
+    <ellipse cx="130" cy="35" rx="30" ry="10" fill="white"/>
+  </g>
+  <!-- Waves -->
+  <path d="M0 230 Q20 225 40 230 Q60 235 80 230 Q100 225 120 230 Q140 235 160 230 Q180 225 200 230 Q220 235 240 230 Q260 225 280 230 Q300 235 320 230 Q340 225 360 230 Q380 235 400 230" stroke="#1a6ff5" stroke-width="1.5" fill="none" opacity="0.3"/>
+</svg>

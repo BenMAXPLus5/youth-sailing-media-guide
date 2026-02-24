@@ -1,0 +1,21 @@
+{
+  "title": "Media Training and Communication Guide for Youth Sailors",
+  "versions": ["web", "verbatim"],
+  "sections": [
+    { "id": "executive-summary", "title": "Executive summary" },
+    { "id": "assumptions", "title": "Assumptions and audience" },
+    { "id": "learning-objectives", "title": "Learning objectives" },
+    { "id": "core-principles", "title": "Core communication principles" },
+    { "id": "message-house", "title": "Message house" },
+    { "id": "interview-flow", "title": "Interview flowchart" },
+    { "id": "social-media", "title": "Social media and safety" },
+    { "id": "social-flow", "title": "Social media posting flowchart" },
+    { "id": "scripts", "title": "Short scripts and sample responses" },
+    { "id": "role-play", "title": "Role-play exercises" },
+    { "id": "practice-schedule", "title": "Practice schedule" },
+    { "id": "rubric", "title": "Assessment rubric" },
+    { "id": "checklist", "title": "One-page checklist" },
+    { "id": "legal-safety", "title": "Legal and safety notes" },
+    { "id": "sources", "title": "Sources and links" }
+  ]
+}
